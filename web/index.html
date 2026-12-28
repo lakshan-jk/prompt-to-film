@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>prompt-to-film — AI film pipeline</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 0; background: #0f1220; color: #e8ebf5; }
+      .wrap { max-width: 860px; margin: 0 auto; padding: 24px; }
+      input, button, select { font: inherit; }
+      .card { background: #1a1e33; border: 1px solid #2a3050; border-radius: 14px; padding: 16px; margin: 12px 0; }
+      .scene img { width: 100%; border-radius: 10px; display: block; }
+      .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+      .bar { height: 8px; background: #2a3050; border-radius: 6px; overflow: hidden; }
+      .bar > div { height: 100%; background: linear-gradient(90deg,#7c5cff,#d65cff); transition: width .3s; }
+      button { background: #7c5cff; color: #fff; border: 0; border-radius: 10px; padding: 10px 16px; cursor: pointer; }
+      button:disabled { opacity: .5; cursor: default; }
+      .muted { color: #9aa3c7; font-size: 13px; }
+      a { color: #b79cff; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
